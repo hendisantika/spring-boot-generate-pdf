@@ -26,7 +26,7 @@ repositories {
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-thymeleaf")
     implementation("org.springframework.boot:spring-boot-starter-web")
-    implementation("org.xhtmlrenderer:flying-saucer-pdf:10.8.0")
+    implementation("org.xhtmlrenderer:flying-saucer-pdf:10.9.0")
     implementation("commons-io:commons-io:2.22.0")
     implementation("com.github.librepdf:openpdf:4.0.0")
     compileOnly("org.projectlombok:lombok")
